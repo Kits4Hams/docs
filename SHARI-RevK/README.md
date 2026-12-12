@@ -30,6 +30,13 @@ Because one module covers all three bands, the SHARI RevK PiX only needs to know
 | ASL3 | [ASL3 Setup Procedure Outline Using the K4H818](Software/ASL3/ASL3_Setup_Outline_SHARI_RevK.pdf) |
 | HamVOIP | [HamVOIP Setup Procedure Outline Using the K4H818](Software/HamVOIP/HamVOIP_Setup_Outline_SHARI_RevK.pdf) |
 
+## K4H818 utilities
+
+| Utility | Document |
+|---|---|
+| K4H818-prog | [K4H818-prog: configure the K4H818 (frequency, tones, squelch, filters)](Software/K4H818-prog_info.pdf) |
+| K4H818-update | [K4H818-update: update the K4H818 firmware](Software/K4H818-update%20info.pdf) |
+
 ## Operation
 
 - [How to Operate SHARI RevK](Operation/Operating_SHARI_RevK.pdf) *(coming soon)*
