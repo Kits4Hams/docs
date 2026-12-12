@@ -7,6 +7,10 @@ An improved replacement for the SA818, designed in the USA by Kits 4 Hams. One m
 - [K4H818 Features Summary](Hardware/K4H818_Features_Summary.pdf)
 - [K4H818 Radio Module Data Sheet](Hardware/K4H818_Radio_Module_Data_Sheet.pdf)
 
+## Programming
+
+- [K4H818 Programming Guide](Programming/K4H818_Programming_Guide.pdf): how to configure the K4H818 with AT+ commands
+  
 ## Software
 
 The programs that set up and update the K4H818 are in their own repositories:
